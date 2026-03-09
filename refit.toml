@@ -1,0 +1,18 @@
+[project]
+agents_dir = "roles"
+
+[targets.opencode]
+enabled = true
+output_dir = "."
+
+[targets.opencode.model_map]
+reasoning = "anthropic/claude-sonnet-4-20250514"
+coding = "anthropic/claude-sonnet-4-20250514"
+
+[targets.claude]
+enabled = true
+output_dir = "."
+
+[targets.claude.model_map]
+reasoning = "opus"
+coding = "sonnet"
